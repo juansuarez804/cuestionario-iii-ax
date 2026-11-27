@@ -13,10 +13,8 @@
 
 | # | Nombres | Apellidos |
 |---|---------|-----------|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
+| 1 | JUAN DIEGO| SUAREZ ARANGO |
+
 
 ---
 
